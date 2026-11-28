@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the private candidate version when referring to this manuscript."
+title: "Finite-q Levin–Lubinsky asymptotics for sharp Nikolskii constants"
+authors:
+  - name: "DannyExperiments"
+version: "1.0.0"
+doi: "10.5281/zenodo.24638403"
+repository-code: "https://github.com/DannyExperiments/finite-q-nikolskii-constants"
+keywords:
+  - Nikolskii constants
+  - Levin–Lubinsky conjecture
+  - entire functions of exponential type
+  - trigonometric polynomials
+  - quasi-norms
+  - band-limited localization

@@ -1,0 +1,5 @@
+name = "finiteQ"
+version = "1.0.0"
+defaultTargets = ["Simultaneous"]
+[[lean_lib]]
+name = "Simultaneous"

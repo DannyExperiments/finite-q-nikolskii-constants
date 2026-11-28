@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+.lake/
+*.olean
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.xdv
+actual*.txt
+ci-paper/

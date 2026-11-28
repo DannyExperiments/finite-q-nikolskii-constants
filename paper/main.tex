@@ -1,0 +1,81 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[margin=27mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\raggedbottom
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\DeclareMathSizes{10}{10}{8}{8}
+\DeclareMathSizes{9}{9}{8}{8}
+\DeclareMathSizes{8}{8}{8}{8}
+\newtheorem{theorem}{Theorem}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathcal E}
+\newcommand{\T}{\mathcal T}
+\newcommand{\one}{\mathbf 1}
+\title{Finite-\(q\) Levin--Lubinsky asymptotics\\for sharp Nikolskii constants}
+\author{DannyExperiments}
+\date{}
+\begin{document}
+\begin{abstract}
+We establish sharp Nikolskii asymptotics from univariate trigonometric polynomials to entire functions of exponential type for \(0<p<q<\infty\). A single translation, selected by averaging the errors in both norm integrals, permits the use of a smooth entire window at negligible bandwidth cost. The same proof handles quasi-norm exponents.
+\end{abstract}
+\maketitle
+
+Let \(\T_n\) be the trigonometric polynomials with frequencies in \([-n,n]\cap\mathbb Z\). Let \(\E_\sigma\) be the entire functions of exponential type at most \(\sigma\). For either class \(Y\), let \(C_{p,q}(Y)\) be the supremum of \(\|f\|_q/\|f\|_p\) over nonzero \(f\in Y\cap L^p\). We use Lebesgue measure on one period of length \(2\pi\) for \(\T_n\) and on \(\R\) for \(\E_\sigma\).
+
+\begin{theorem}
+For \(0<p<q<\infty\),
+\[
+\lim_{n\to\infty}n^{1/q-1/p}C_{p,q}(\T_n)=C_{p,q}(\E_1).
+\]
+\end{theorem}
+
+This gives the univariate identity-operator instance of Gorbachev's question \cite[Section 7, item 1]{gorbachev} and of Ganzburg's Conjecture 1.6 \cite{ganzburg}. The lower estimate is available in greater generality \cite{ganzburg,tikhonov}. Levin and Lubinsky use reciprocal constants and normalized circle measure \cite[(1.5)]{levin}. If \(b=1/p-1/q\), their degree \(\le 2n\) constant is \((2\pi)^{-b}/C_{p,q}(\T_n)\), by modulating to center the frequencies. The displayed limit gives their type-\(\pi\) constant \(1/C_{p,q}(\E_\pi)\) after multiplying by \((2n+1)^b\). Monotonicity of the unscaled reciprocal constant in the degree gives the intervening degrees by squeezing.
+
+\section{Upper estimate}
+The classical \(p\)-to-supremum Nikolskii bound \cite[(1.16)]{ganzburg} gives boundedness on \(\R\) for \(\E_1\cap L^p\) for all \(p>0\). Since \(|f|^q\le \|f\|_\infty^{q-p}|f|^p\), it also gives finiteness of \(C_{p,q}(\E_1)\). Dilation yields \(C_{p,q}(\E_\sigma)=\sigma^b C_{p,q}(\E_1)\) for \(\sigma>0\).
+
+Write \(I=[-1/2,1/2]\) and \(L=2\pi n\) for \(n\ge1\). For \(P\in\T_n\), set \(F(t)=P(t/n)\), of period \(L\) and type at most 1. For \(r>0\) write \(M_r=\int_{LI}|F|^r\). Then
+\[
+M_q^{1/q}/M_p^{1/p}=n^{-b}\|P\|_q/\|P\|_p
+\]
+for \(P\ne0\).
+
+Choose a nonnegative Schwartz function \(K\) of type at most 1 with integral 1. Squaring the inverse angular-frequency Fourier transform of a nonzero real even smooth bump supported in \((-1/2,1/2)\), then normalizing the integral, gives such a kernel. For \(A\ge1\) put
+\[
+W_A(z)=\int_I A K(A(z-u))\,du,\qquad
+e_r(A)=\int_{\R}|W_A(t)^r-\one_I(t)|\,dt .
+\]
+The Fourier integral gives type at most \(A\), and the approximate identity gives \(W_A(t)\to\one_I(t)\) off the endpoints, with \(0\le W_A\le 1\) on \(\R\). For \(|t|>1\), Schwartz decay gives
+\[
+W_A(t)\le C_M A\bigl(1+A(|t|-1/2)\bigr)^{-M}
+       \le C'_M(1+|t|)^{-M}
+\]
+for each \(M\ge1\), uniformly in \(A\ge1\). Choose \(Mr>1\). Dominated convergence now gives \(e_r(A)\to0\).
+
+For \(s\in[0,L]\), define
+\[
+E_r(s)=M_r^{-1}\int_{\R}|F(t+s)|^r
+       |W_A(t/L)^r-\one_{LI}(t)|\,dt .
+\]
+Since \(\int_0^L|F(t+s)|^rds=M_r\), Tonelli and \(t=Lu\) show that \(L^{-1}\int_0^L E_r(s)\,ds=e_r(A)\). The functions \(E_r\) are continuous by boundedness of \(F\) and dominated convergence. Thus there is a common shift \(s\) with \(E_p(s)+E_q(s)\le \varepsilon_A:=e_p(A)+e_q(A)\). The product \(G(t)=F(t+s)W_A(t/L)\) is nonzero, has type at most \(1+A/L\), and belongs to every \(L^r(\R)\), \(r>0\). Periodicity gives
+\[
+(1-\varepsilon_A)M_r\le\|G\|_r^r\le(1+\varepsilon_A)M_r
+\quad(r=p,q).
+\]
+If \(A\) is large enough that \(\varepsilon_A<1\), the sharp entire inequality and dilation imply
+\[
+\frac{M_q^{1/q}}{M_p^{1/p}}\le
+\frac{(1+\varepsilon_A)^{1/p}}{(1-\varepsilon_A)^{1/q}}
+(1+A/L)^b C_{p,q}(\E_1).
+\]
+Take the supremum over \(P\), then the upper limit as \(n\to\infty\) for fixed \(A\), then \(A\to\infty\).
+
+\section{Lower estimate}
+Fix \(0\ne f\in\E_1\cap L^p(\R)\). It is bounded and belongs to \(L^q\) by the estimate above. Choose a Schwartz function \(\psi\) of type at most 1 with \(\psi(0)=1\) as the inverse transform of a normalized smooth bump. For \(0<h<1/2\) put \(g_h(t)=f((1-h)t)\psi(ht)\). It is of type at most 1 and rapidly decays on \(\R\). Substituting \(u=(1-h)t\) and using dominated convergence with majorant \(\|\psi\|_\infty^r|f(u)|^r\) gives \(\|g_h\|_r\to\|f\|_r\) for \(r=p,q\).
+
+At fixed \(h\), write \(g=g_h\). The \(L^2\) Paley--Wiener theorem gives Fourier support in \([-1,1]\). The continuous representative from \(g\in L^1\) vanishes pointwise outside that interval. The locally uniformly convergent series \(F_n(t)=\sum_{j\in\mathbb Z}g(t+jL)\) has Fourier coefficients \(\widehat g(k/n)/L\), with angular-frequency convention \(\widehat g(\xi)=\int_{\R}g(t)e^{-it\xi}\,dt\). By Fourier uniqueness, \(F_n\) belongs to the scaled class \(\T_n\) on the period \(L\). On \(LI\), the bound \(|t+jL|\ge(|j|-1/2)L\) for \(j\ne0\) gives uniform error \(|F_n(t)-g(t)|=O_{h,f,M}(L^{-M})\) for all \(M>1\). Its \(L^r(LI)\) size tends to zero by taking \(Mr>1\). For \(r\ge1\) the triangle inequality gives convergence of the norms. For \(0<r<1\), use \(\big||a+b|^r-|a|^r\big|\le |b|^r\) and convergence of the \(r\)-power integrals of \(g\) on the expanding intervals. Thus \(\|F_n\|_{L^r(LI)}\to\|g\|_r\) for both \(r=p,q\). The normalized sharp ratios have lower limit at least \(\|g\|_q/\|g\|_p\). Let \(h\downarrow0\) and take the supremum over \(f\).
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

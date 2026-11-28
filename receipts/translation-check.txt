@@ -1,0 +1,1 @@
+256 four-point inputs: both translation averages and common-shift bound passed exactly.
