@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the private candidate version when referring to this manuscript."
+message: "Cite the version when referring to this manuscript."
 title: "Finite-q Levin–Lubinsky asymptotics for sharp Nikolskii constants"
 authors:
   - name: "DannyExperiments"
@@ -13,3 +13,4 @@ keywords:
   - trigonometric polynomials
   - quasi-norms
   - band-limited localization
+date-released: 2026-11-29

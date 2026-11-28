@@ -1,3 +1,1 @@
-# License status
-
-All rights reserved for this private candidate. External references remain under their respective terms.
+All rights reserved. External references retain their respective terms.

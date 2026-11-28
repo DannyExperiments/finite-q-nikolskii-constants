@@ -1,9 +1,9 @@
 # Finite-q Levin–Lubinsky asymptotics for sharp Nikolskii constants
 
 [![Repository verification](https://github.com/DannyExperiments/finite-q-nikolskii-constants/actions/workflows/verify.yml/badge.svg)](https://github.com/DannyExperiments/finite-q-nikolskii-constants/actions/workflows/verify.yml)
-[![Partial Lean check](https://github.com/DannyExperiments/finite-q-nikolskii-constants/actions/workflows/lean.yml/badge.svg)](https://github.com/DannyExperiments/finite-q-nikolskii-constants/actions/workflows/lean.yml)
+[![Partial Lean check · finite common shift](https://github.com/DannyExperiments/finite-q-nikolskii-constants/actions/workflows/lean.yml/badge.svg)](https://github.com/DannyExperiments/finite-q-nikolskii-constants/actions/workflows/lean.yml)
 [![PDF build](https://github.com/DannyExperiments/finite-q-nikolskii-constants/actions/workflows/pdf.yml/badge.svg)](https://github.com/DannyExperiments/finite-q-nikolskii-constants/actions/workflows/pdf.yml)
-[![Reserved DOI 10.5281/zenodo.24638403](https://img.shields.io/badge/DOI-reserved-lightgrey)](https://doi.org/10.5281/zenodo.24638403)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24638403-blue)](https://doi.org/10.5281/zenodo.24638403)
 
 For every \(0<p<q<\infty\), the sharp \(L^p\)-to-\(L^q\) constant for univariate trigonometric polynomials of degree at most \(n\), divided by \(n^{1/p-1/q}\), tends to the sharp constant for entire functions of exponential type at most one. This includes \(p,q<1\).
 
